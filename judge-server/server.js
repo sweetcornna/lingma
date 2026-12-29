@@ -3,7 +3,7 @@ const cors = require('cors');
 const { exec, spawn } = require('child_process');
 const fs = require('fs');
 const path = require('path');
-const { v4: uuidv4 } = require('uuid');
+const { randomUUID } = require('node:crypto');
 
 const app = express();
 const PORT = 3002;  // 判题服务使用3002端口
@@ -522,7 +522,7 @@ app.post('/api/judge', async (req, res) => {
   }
   jobAcquired = true;
 
-  const jobId = uuidv4();
+  const jobId = randomUUID();
   const workDir = path.join(TEMP_DIR, jobId);
   fs.mkdirSync(workDir, { recursive: true });
   
@@ -703,7 +703,7 @@ app.post('/api/run', async (req, res) => {
   }
   jobAcquired = true;
 
-  const jobId = uuidv4();
+  const jobId = randomUUID();
   const workDir = path.join(TEMP_DIR, jobId);
   fs.mkdirSync(workDir, { recursive: true });
   

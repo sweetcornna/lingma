@@ -9,8 +9,7 @@
   },
   "dependencies": {
     "express": "^4.22.2",
-    "cors": "^2.8.5",
-    "uuid": "^9.0.0"
+    "cors": "^2.8.5"
   },
   "overrides": {
     "express": {

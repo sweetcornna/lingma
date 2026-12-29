@@ -54,7 +54,6 @@ function loadServerModule({ exec, execSync, spawn: spawnMock } = {}) {
       if (id === 'path') return path;
       if (id === 'express') return createMockExpress();
       if (id === 'cors') return () => (_req, _res, next) => next && next();
-      if (id === 'uuid') return { v4: () => 'test-job-id' };
       return require(id);
     },
     process,
