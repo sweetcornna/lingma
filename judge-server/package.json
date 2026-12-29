@@ -8,7 +8,7 @@
     "test": "node --test --test-concurrency=1 ./tests/judge-server.test.js"
   },
   "dependencies": {
-    "express": "^4.22.2",
+    "express": "^4.22.3",
     "cors": "^2.8.5"
   },
   "overrides": {
